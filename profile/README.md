@@ -18,7 +18,7 @@
 
 - **Main lobby ([here](https://github.com/ResearcherPT/vnptmodemresearch))**<br>
 - **Compiler cross platform ([here](https://github.com/ResearcherPT/cross-compiler))**
-- **OpenWrt cho XSW-050NS ([here](https://github.com/ResearcherPT/openwrt-xsw050ns)) (maintained by [@voz188](https://github.com/voz188), formerly knows as @longnt2007)**
+- **OpenWrt cho XSW050-NS ([here](https://github.com/ResearcherPT/openwrt-xsw050ns)) (maintained by [@voz188](https://github.com/voz188), formerly knows as @longnt2007)**
 - **Đồ chơi cho GW040-NS ([here](https://github.com/ResearcherPT/gw040ns-firmware))**
 ---
 <h4 align="center">Member trong organization</h4>
